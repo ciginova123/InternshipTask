@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="logo">Linked<span>in</span></div>
+
+    <div class="login-container">
+      <div class="sign-in">
+        Sign in
+        <p>New to Linkein? <a href="#">Join now</a></p>
+      </div>
+
+      <div class="sign-in-op">
+        <button><i class="fa-brands fa-google"></i>Continue with Google</button>
+        <button>
+          <i class="fa-brands fa-microsoft"></i> Sign in with Microsoft
+        </button>
+        <button><i class="fa-brands fa-apple"></i>Sign in with Apple</button>
+
+        <p>
+          By continuing, you agree to LinkedIn’s <a href="#">User Agreement, </a
+          ><a href="#">Privacy Policy </a>and <a href="#">Cookie Policy</a>
+        </p>
+      </div>
+
+      <div class="login-box">
+        <form action="#" id="login-form">
+          <div class="input-group">
+            <label>Email or Phone</label>
+            <input type="text" id="email" />
+          </div>
+
+          <div class="input-group">
+            <label>Password</label>
+
+            <input type="password" id="password" />
+
+            <i class="fa-solid fa-eye" id="pass-icon"></i>
+          </div>
+
+          <a href="#" class="forgot">Forgot password?</a>
+
+          <div class="checkbox">
+            <input type="checkbox" />
+            <p>Keep me Signed in</p>
+          </div>
+
+          <button type="submit" class="login-btn" id="login-btn">Sign in</button>
+
+          <div id="result"></div>
+
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>
+        LinkedIn Corporation © 2026 <a href="#">User Agreement </a
+        ><a href="#">Privacy Policy </a><a href="#">Community Guidelines </a>
+        <a href="#">Cookie Policy </a><a href="#">Copyright Policy </a
+        ><a href="#">Send Feedback</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
