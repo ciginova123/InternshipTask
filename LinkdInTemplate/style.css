@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: white;
+    min-height: 100vh;
+}
+.logo{
+    color: #0a66c2;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 30px 0 25px 5%;
+}
+
+.logo span{
+    background-color: #0a66c2;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 6px;
+}
+
+
+.login-container{
+    background-color: white;
+    width: 470px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sign-in{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.sign-in p{
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+.sign-in a{
+    color: #0a66c2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sign-in-op{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sign-in-op button{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sign-in-op i{
+    font-size: 20px;
+    padding-right: 3px;
+}
+
+.sign-in-op button:hover{
+    background-color: #f3f3f3;
+}
+
+.sign-in-op p{
+    font-size: 12px;
+    color: #666;
+    line-height: 1.6;
+    margin: 10px 0 20px;
+}
+
+.sign-in-op a{
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-box{
+    width: 100%;
+}
+
+
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 40px 13px 13px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border: 2px solid #0a66c2;
+}
+
+.input-group #pass-icon {
+    position: absolute;
+    right: 12px;
+    top: 42px;
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+}
+
+.input-group .fa-eye:hover {
+    color: #0a66c2;
+}
+
+.forgot {
+    color: #0a66c2;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+.checkbox{
+    display: flex;
+    padding: 30px 0 30px;
+    gap: 10px;
+}
+
+.checkbox input{
+   height: 25px;
+   width: 25px;
+}
+
+.checkbox p{
+    font-size: 14px;
+    color: #333;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    margin: 10px;
+    background-color: #0a66c2;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #004182;
+}
+
+.footer{
+    width: 100%;
+    margin-top: 40px;
+    padding: 20px 15px;
+    text-align: center;
+}
+
+.footer p{
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+
+.footer a{
+    text-decoration: none;
+    color: #333;
+    gap: 10px;
+}
+
+
+@media(max-width: 480px){
+    .logo{
+        margin: 25px 20px;
+    }
+
+    .login-container {
+        width: 92%;
+        padding: 22px;
+    }
+
+    .sign-in {
+        font-size: 26px;
+    }
+}
