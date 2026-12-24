@@ -1,0 +1,15 @@
+{
+    "name": "wandh/composer-project",
+    "description": "CompApp",
+    "autoload": {
+        "psr-4": {
+            "Wandh\\ComposerProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Arjun"
+        }
+    ],
+    "require": {}
+}

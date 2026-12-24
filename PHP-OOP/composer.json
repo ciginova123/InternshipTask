@@ -1,0 +1,17 @@
+{
+    "name": "arjun/php-oop",
+    "description": "PHP OOP Learning Project",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Arjun\\PhpOop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Arjun"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
